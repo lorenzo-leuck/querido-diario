@@ -1,0 +1,20 @@
+........................................................................ [ 52%]
+..................................................................       [100%]
+=============================== warnings summary ===============================
+tests/test_blocking.py::TestMiddlewareOrderInProjectSettings::test_detects_challenge_in_gzip_encoded_response
+tests/test_blocking.py::TestMiddlewareOrderInProjectSettings::test_gzip_encoded_real_content_passes_through
+  <workspace>/repo/querido_diario_raspadores/.venv/lib/python3.13/site-packages/scrapy/core/downloader/middleware.py:44: ScrapyDeprecationWarning: GazetteDownloaderMiddleware.process_request() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+    self._check_mw_method_spider_arg(mw.process_request)
+
+tests/test_blocking.py::TestMiddlewareOrderInProjectSettings::test_detects_challenge_in_gzip_encoded_response
+tests/test_blocking.py::TestMiddlewareOrderInProjectSettings::test_gzip_encoded_real_content_passes_through
+  <workspace>/repo/querido_diario_raspadores/.venv/lib/python3.13/site-packages/scrapy/core/downloader/middleware.py:47: ScrapyDeprecationWarning: GazetteDownloaderMiddleware.process_response() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+    self._check_mw_method_spider_arg(mw.process_response)
+
+tests/test_blocking.py::TestMiddlewareOrderInProjectSettings::test_detects_challenge_in_gzip_encoded_response
+tests/test_blocking.py::TestMiddlewareOrderInProjectSettings::test_gzip_encoded_real_content_passes_through
+  <workspace>/repo/querido_diario_raspadores/.venv/lib/python3.13/site-packages/scrapy/core/downloader/middleware.py:50: ScrapyDeprecationWarning: GazetteDownloaderMiddleware.process_exception() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+    self._check_mw_method_spider_arg(mw.process_exception)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+138 passed, 6 warnings in 2.29s

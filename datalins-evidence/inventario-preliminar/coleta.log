@@ -1,0 +1,271 @@
+2026-12-25 15:10:54 [scrapy.utils.log] INFO: Scrapy 2.14.2 started (bot: gazette)
+2026-12-25 15:10:54 [scrapy.utils.log] INFO: Versions:
+{'lxml': '6.1.1',
+ 'libxml2': '2.14.6',
+ 'cssselect': '1.4.0',
+ 'parsel': '1.11.0',
+ 'w3lib': '2.4.1',
+ 'Twisted': '25.5.0',
+ 'Python': '3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]',
+ 'pyOpenSSL': '26.3.0 (OpenSSL 4.0.1 9 Jun 2026)',
+ 'cryptography': '49.0.0',
+ 'Platform': 'Linux-6.18.64-x86_64-with-glibc2.41'}
+2026-12-25 15:10:54 [to_cachoeirinha] INFO: Collecting data from 2020-03-04 to 2026-12-25.
+2026-12-25 15:10:54 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-12-25 15:10:54 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.logcount.LogCount',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.feedexport.FeedExporter',
+ 'scrapy.extensions.logstats.LogStats']
+2026-12-25 15:10:54 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'gazette',
+ 'COMMANDS_MODULE': 'gazette.commands',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 2,
+ 'DOWNLOAD_DELAY': 0.5,
+ 'DOWNLOAD_TIMEOUT': 45,
+ 'FILES_STORE_S3_ACL': '',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'gazette.spiders',
+ 'RETRY_TIMES': 1,
+ 'SPIDER_MODULES': ['gazette.spiders'],
+ 'TELNETCONSOLE_ENABLED': False,
+ 'TEMPLATES_DIR': 'templates',
+ 'USER_AGENT': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:108.0) '
+               'Gecko/20100101 Firefox/108.0'}
+2026-12-25 15:10:54 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'gazette.middlewares.GazetteDownloaderMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'gazette.middlewares.ZyteSmartProxyMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-12-25 15:10:54 [py.warnings] WARNING: <workspace>/repo/querido_diario_raspadores/.venv/lib/python3.13/site-packages/scrapy/core/downloader/middleware.py:44: ScrapyDeprecationWarning: GazetteDownloaderMiddleware.process_request() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(mw.process_request)
+
+2026-12-25 15:10:54 [py.warnings] WARNING: <workspace>/repo/querido_diario_raspadores/.venv/lib/python3.13/site-packages/scrapy/core/downloader/middleware.py:47: ScrapyDeprecationWarning: GazetteDownloaderMiddleware.process_response() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(mw.process_response)
+
+2026-12-25 15:10:54 [py.warnings] WARNING: <workspace>/repo/querido_diario_raspadores/.venv/lib/python3.13/site-packages/scrapy/core/downloader/middleware.py:50: ScrapyDeprecationWarning: GazetteDownloaderMiddleware.process_exception() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(mw.process_exception)
+
+2026-12-25 15:10:54 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-12-25 15:10:54 [scrapy.middleware] INFO: Enabled item pipelines:
+['gazette.pipelines.GazetteDateFilteringPipeline',
+ 'gazette.pipelines.DefaultValuesPipeline']
+2026-12-25 15:10:54 [to_praia_norte] INFO: Collecting data from 2021-09-10 to 2026-12-25.
+2026-12-25 15:10:54 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-12-25 15:10:54 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.logcount.LogCount',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.feedexport.FeedExporter',
+ 'scrapy.extensions.logstats.LogStats']
+2026-12-25 15:10:54 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'gazette',
+ 'COMMANDS_MODULE': 'gazette.commands',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 2,
+ 'DOWNLOAD_DELAY': 0.5,
+ 'DOWNLOAD_TIMEOUT': 45,
+ 'FILES_STORE_S3_ACL': '',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'gazette.spiders',
+ 'RETRY_TIMES': 1,
+ 'SPIDER_MODULES': ['gazette.spiders'],
+ 'TELNETCONSOLE_ENABLED': False,
+ 'TEMPLATES_DIR': 'templates',
+ 'USER_AGENT': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:108.0) '
+               'Gecko/20100101 Firefox/108.0'}
+2026-12-25 15:10:54 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'gazette.middlewares.GazetteDownloaderMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'gazette.middlewares.ZyteSmartProxyMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-12-25 15:10:54 [py.warnings] WARNING: <workspace>/repo/querido_diario_raspadores/.venv/lib/python3.13/site-packages/scrapy/core/downloader/middleware.py:44: ScrapyDeprecationWarning: GazetteDownloaderMiddleware.process_request() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(mw.process_request)
+
+2026-12-25 15:10:54 [py.warnings] WARNING: <workspace>/repo/querido_diario_raspadores/.venv/lib/python3.13/site-packages/scrapy/core/downloader/middleware.py:47: ScrapyDeprecationWarning: GazetteDownloaderMiddleware.process_response() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(mw.process_response)
+
+2026-12-25 15:10:54 [py.warnings] WARNING: <workspace>/repo/querido_diario_raspadores/.venv/lib/python3.13/site-packages/scrapy/core/downloader/middleware.py:50: ScrapyDeprecationWarning: GazetteDownloaderMiddleware.process_exception() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(mw.process_exception)
+
+2026-12-25 15:10:54 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-12-25 15:10:54 [scrapy.middleware] INFO: Enabled item pipelines:
+['gazette.pipelines.GazetteDateFilteringPipeline',
+ 'gazette.pipelines.DefaultValuesPipeline']
+2026-12-25 15:10:54 [to_riachinho] INFO: Collecting data from 2021-01-26 to 2026-12-25.
+2026-12-25 15:10:54 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-12-25 15:10:54 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.logcount.LogCount',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.feedexport.FeedExporter',
+ 'scrapy.extensions.logstats.LogStats']
+2026-12-25 15:10:54 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'gazette',
+ 'COMMANDS_MODULE': 'gazette.commands',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 2,
+ 'DOWNLOAD_DELAY': 0.5,
+ 'DOWNLOAD_TIMEOUT': 45,
+ 'FILES_STORE_S3_ACL': '',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'gazette.spiders',
+ 'RETRY_TIMES': 1,
+ 'SPIDER_MODULES': ['gazette.spiders'],
+ 'TELNETCONSOLE_ENABLED': False,
+ 'TEMPLATES_DIR': 'templates',
+ 'USER_AGENT': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:108.0) '
+               'Gecko/20100101 Firefox/108.0'}
+2026-12-25 15:10:54 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'gazette.middlewares.GazetteDownloaderMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'gazette.middlewares.ZyteSmartProxyMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-12-25 15:10:54 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-12-25 15:10:54 [scrapy.middleware] INFO: Enabled item pipelines:
+['gazette.pipelines.GazetteDateFilteringPipeline',
+ 'gazette.pipelines.DefaultValuesPipeline']
+2026-12-25 15:10:54 [scrapy.core.engine] INFO: Spider opened
+2026-12-25 15:10:54 [scrapy.core.engine] INFO: Spider opened
+2026-12-25 15:10:54 [scrapy.core.engine] INFO: Spider opened
+2026-12-25 15:10:54 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-12-25 15:10:54 [to_cachoeirinha] INFO: Spider opened: to_cachoeirinha
+2026-12-25 15:10:54 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-12-25 15:10:54 [to_praia_norte] INFO: Spider opened: to_praia_norte
+2026-12-25 15:10:54 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-12-25 15:10:54 [to_riachinho] INFO: Spider opened: to_riachinho
+2026-12-25 15:11:40 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-12-25 15:11:40 [scrapy.extensions.feedexport] INFO: Stored csv feed (586 items) in: <workspace>/investigacao/datalins/full-metadata/to_riachinho.csv
+2026-12-25 15:11:40 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 67698,
+ 'downloader/request_count': 59,
+ 'downloader/request_method_count/GET': 59,
+ 'downloader/response_bytes': 676307,
+ 'downloader/response_count': 59,
+ 'downloader/response_status_count/200': 59,
+ 'elapsed_time_seconds': 45.368152,
+ 'feedexport/success_count/FileFeedStorage': 1,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 12, 25, 18, 11, 40, 112618, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 4874309,
+ 'httpcompression/response_count': 59,
+ 'item_scraped_count': 586,
+ 'items_per_minute': 781.3333333333334,
+ 'log_count/INFO': 3,
+ 'memusage/max': 103440384,
+ 'memusage/startup': 103440384,
+ 'request_depth_max': 58,
+ 'response_received_count': 59,
+ 'responses_per_minute': 78.66666666666667,
+ 'scheduler/dequeued': 59,
+ 'scheduler/dequeued/memory': 59,
+ 'scheduler/enqueued': 59,
+ 'scheduler/enqueued/memory': 59,
+ 'start_time': datetime.datetime(2026, 12, 25, 18, 10, 54, 744466, tzinfo=datetime.timezone.utc)}
+2026-12-25 15:11:40 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-12-25 15:11:41 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-12-25 15:11:41 [scrapy.extensions.feedexport] INFO: Stored csv feed (682 items) in: <workspace>/investigacao/datalins/full-metadata/to_praia_norte.csv
+2026-12-25 15:11:41 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 79387,
+ 'downloader/request_count': 69,
+ 'downloader/request_method_count/GET': 69,
+ 'downloader/response_bytes': 984121,
+ 'downloader/response_count': 69,
+ 'downloader/response_status_count/200': 69,
+ 'elapsed_time_seconds': 46.304724,
+ 'feedexport/success_count/FileFeedStorage': 1,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 12, 25, 18, 11, 41, 48592, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 5874560,
+ 'httpcompression/response_count': 69,
+ 'item_scraped_count': 682,
+ 'items_per_minute': 889.5652173913043,
+ 'log_count/INFO': 9,
+ 'memusage/max': 103440384,
+ 'memusage/startup': 103440384,
+ 'request_depth_max': 68,
+ 'response_received_count': 69,
+ 'responses_per_minute': 90.0,
+ 'scheduler/dequeued': 69,
+ 'scheduler/dequeued/memory': 69,
+ 'scheduler/enqueued': 69,
+ 'scheduler/enqueued/memory': 69,
+ 'start_time': datetime.datetime(2026, 12, 25, 18, 10, 54, 743868, tzinfo=datetime.timezone.utc)}
+2026-12-25 15:11:41 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-12-25 15:11:54 [scrapy.extensions.logstats] INFO: Crawled 82 pages (at 82 pages/min), scraped 821 items (at 821 items/min)
+2026-12-25 15:11:57 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-12-25 15:11:57 [scrapy.extensions.feedexport] INFO: Stored csv feed (866 items) in: <workspace>/investigacao/datalins/full-metadata/to_cachoeirinha.csv
+2026-12-25 15:11:57 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 99119,
+ 'downloader/request_count': 87,
+ 'downloader/request_method_count/GET': 87,
+ 'downloader/response_bytes': 996139,
+ 'downloader/response_count': 87,
+ 'downloader/response_status_count/200': 87,
+ 'elapsed_time_seconds': 63.062657,
+ 'feedexport/success_count/FileFeedStorage': 1,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 12, 25, 18, 11, 57, 805567, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 7262255,
+ 'httpcompression/response_count': 87,
+ 'item_scraped_count': 866,
+ 'items_per_minute': 824.7619047619047,
+ 'log_count/INFO': 16,
+ 'memusage/max': 131211264,
+ 'memusage/startup': 103440384,
+ 'request_depth_max': 86,
+ 'response_received_count': 87,
+ 'responses_per_minute': 82.85714285714285,
+ 'scheduler/dequeued': 87,
+ 'scheduler/dequeued/memory': 87,
+ 'scheduler/enqueued': 87,
+ 'scheduler/enqueued/memory': 87,
+ 'start_time': datetime.datetime(2026, 12, 25, 18, 10, 54, 742910, tzinfo=datetime.timezone.utc)}
+2026-12-25 15:11:57 [scrapy.core.engine] INFO: Spider closed (finished)
